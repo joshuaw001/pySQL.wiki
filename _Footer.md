@@ -1,2 +1,0 @@
-Next:
-Go to homepage:
