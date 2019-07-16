@@ -28,7 +28,7 @@ But let’s look at the basic ones :)
 An example file (that contains all of the above):
 **example.pysql**
 ```
-BEGIN FILE `example.pysql`;
+BEGIN FILE `example.pysql` AS `ex`;
 
 CREATE ENUM `GENDER` (
 MALE,
@@ -42,7 +42,7 @@ INSERT FROM `census` WITH INDEXES BEING (1, `Mary`, `johann`,FEMALE);
 
 CHANGE NAME `census` TO `population`;
 
-END FILE `example.pysql`;
+END FILE `ex`;
 ```
 
 ***
