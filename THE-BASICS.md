@@ -3,7 +3,7 @@
 This tutorial covers:
 * commands
 * data types
-* the c:/pysql directory
+* keywords
 
 *** 
 
@@ -24,3 +24,25 @@ But let’s look at the basic ones :)
 ⚙️  BEGIN FILE : initiates the current file.
 
 ⚙️  END FILE   : terminates the current file.
+
+An example file (that contains all of the above):
+**example.pysql**
+```
+BEGIN FILE `example.pysql`;
+
+CREATE ENUM `GENDER` (
+MALE,
+FEMALE,
+OTHER
+);
+
+CREATE TABLE `census` INDEXES (id INT, first TEXT, last TEXT, gender GENDERS);
+
+INSERT FROM `census` WITH INDEXES BEING (1, `Mary`, `johann`,FEMALE);
+
+CHANGE NAME `census` TO `population`;
+
+END FILE `example.pysql`;
+```
+
+***
