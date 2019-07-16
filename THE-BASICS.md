@@ -7,7 +7,7 @@ This tutorial covers:
 
 *** 
 
-##commmands
+## commands
 
 There are quite a few commands in pysql. 
 
