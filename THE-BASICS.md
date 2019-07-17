@@ -32,17 +32,18 @@ But let’s look at the basic ones :)
 
 The data types are:
 
-* ENUM = A custom data type with a set of values †
-* INT  = An integer
-* TEXT = A set of CHAR values
-* CHAR = A single ascii character
-* CODE = A piece of pysql code
-* FLOAT= A decimal number
-* MULTI= A multiline TEXT value
-* BIN  = A piece of binary code
-* OCT  = A piece of octal code
-* HEX  = A piece of hexidecimal code
-* DEC  = A normal number, same as INT or FLOAT
+* MATRIX= An ENUM for INT, DEC, FLOAT, BIN, OCT, and HEX only
+* ENUM  = A custom data type with a set of values †
+* INT   = An integer
+* TEXT  = A set of CHAR values
+* CHAR  = A single ascii character
+* CODE  = A piece of pysql code
+* FLOAT = A decimal number
+* MULTI = A multiline TEXT value
+* BIN   = A piece of binary code
+* OCT   = A piece of octal code
+* HEX   = A piece of hexidecimal code
+* DEC   = A normal number, same as INT or FLOAT
 
 † an ENUM type can have up to 64 values, those values can be anything except another ENUM.
 
