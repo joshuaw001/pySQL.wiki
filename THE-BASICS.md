@@ -65,7 +65,7 @@ FEMALE,
 OTHER
 );
 
-CREATE TABLE `census` INDEXES (id INT, first TEXT, last TEXT, gender GENDERS);
+CREATE TABLE `census` INDEXES (id INT, first TEXT, last TEXT, gender GENDER);
 
 INSERT FROM `census` WITH INDEXES BEING (1, `Mary`, `johann`,FEMALE);
 
