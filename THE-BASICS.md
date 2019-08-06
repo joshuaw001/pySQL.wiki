@@ -27,7 +27,7 @@ But let’s look at the basic ones :)
 * END FILE   : terminates the current file.
 
 * KILL       : deletes data, tables, databases, and other files besides the current file.
-<jkl>
+
 ***
 
 ## data types
